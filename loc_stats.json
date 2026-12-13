@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-12T13:11:42.678667",
-  "total_lines": 544061,
+  "timestamp": "2026-12-13T11:01:16.024724",
+  "total_lines": 400131,
   "languages": {
-    "Python": 409081,
-    "JavaScript": 127878,
+    "Python": 347455,
+    "JavaScript": 45574,
     "Go": 2577,
     "Java": 4525
   },
@@ -25,10 +25,6 @@
     },
     "loadbalancer-go": {
       "Go": 282
-    },
-    "management-system": {
-      "Python": 61626,
-      "JavaScript": 82304
     },
     "MeetInsights": {
       "Python": 610
